@@ -35,3 +35,83 @@ The application allows users to enter their name and company, submit their infor
 ### 1. Clone the repository
 
 ```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### 2. Navigate to the project
+
+```bash
+cd unit3-smallProject-app
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## How It Works
+
+1. The user enters their name and company.
+2. React validates the form.
+3. The application sends a POST request to JSONPlaceholder.
+4. The application handles the API response.
+5. After a successful response, the dashboard displays the submitted information.
+
+## Project Structure
+
+```text
+src/
+├── img/
+│   └── 1.png
+├── App.tsx
+├── App.css
+├── ContactManager.tsx
+├── index.css
+└── main.tsx
+```
+
+## What I Learned
+
+Through this project, I practised:
+
+- Building reusable React components.
+- Managing component state with `useState`.
+- Passing data between components using props.
+- Creating controlled forms.
+- Handling form submission events.
+- Working with TypeScript interfaces.
+- Making API requests with Fetch.
+- Managing asynchronous operations with `async/await`.
+- Implementing loading and error states.
+- Creating responsive layouts with CSS.
+
+## Future Improvements
+
+- Store multiple contacts.
+- Display all contacts in a list.
+- Add edit and delete functionality.
+- Connect to a persistent backend database.
+- Implement search and filtering.
+
+## API Note
+
+This project uses [JSONPlaceholder](https://jsonplaceholder.typicode.com/) as a mock REST API. POST requests simulate creating contacts, but the data is not permanently stored.
+
+---
+
+**Developed as a personal learning project using React and TypeScript.**
+
+## Getting Started
+
+### 1. Clone the repository
+
+```bash
