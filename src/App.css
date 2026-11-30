@@ -1,0 +1,228 @@
+
+/* MAIN APP */
+
+.app-shell {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+  width: 100%;
+  padding: 36px;
+  background: #171d35;
+  color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(23, 29, 53, 0.2);
+}
+
+/* HEADER */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #39415c;
+}
+
+.dashboard-header h2 {
+  margin: 0;
+  font-size: 16px;
+  letter-spacing: 1.5px;
+}
+
+.dashboard-header p {
+  margin: 6px 0 0;
+  color: #aab3d0;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.user-avatar {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #586ac8;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* DASHBOARD HEADING */
+
+.dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 35px 0 25px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #9eaeff;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.dashboard-heading h1 {
+  margin: 8px 0;
+  font-size: 32px;
+}
+
+.subtitle {
+  margin: 0;
+  color: #aab3d0;
+  font-size: 14px;
+}
+
+.status-badge {
+  padding: 8px 12px;
+  background: #293c3d;
+  color: #8ee0ad;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* STATISTICS */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.stat-card {
+  padding: 22px;
+  background: #293252;
+  border-radius: 14px;
+}
+
+.stat-icon {
+  display: block;
+  color: #9eaeff;
+  font-size: 25px;
+}
+
+.stat-card h2 {
+  margin: 15px 0 5px;
+  font-size: 30px;
+}
+
+.stat-card p {
+  margin: 0;
+  color: #b6bed5;
+  font-size: 13px;
+}
+
+/* CONTACT SECTION */
+
+.contacts-section {
+  margin-top: 25px;
+  padding: 24px;
+  background: #293252;
+  border-radius: 14px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.section-heading span {
+  color: #aab3d0;
+  font-size: 12px;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.contact-avatar {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #586ac8;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.contact-info {
+  flex: 1;
+}
+
+.contact-info h3 {
+  margin: 0 0 5px;
+  font-size: 15px;
+}
+
+.contact-info p {
+  margin: 0;
+  color: #b6bed5;
+  font-size: 13px;
+}
+
+.new-badge {
+  padding: 6px 10px;
+  background: #293c3d;
+  color: #8ee0ad;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+/* ADD CONTACT BUTTON */
+
+.add-contact-button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  background: #586ac8;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-contact-button:hover {
+  background: #7182df;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 22px;
+  }
+
+  .dashboard-heading h1 {
+    font-size: 26px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contacts-section {
+    padding: 18px;
+  }
+}
